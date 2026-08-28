@@ -1,0 +1,37 @@
+
+============================================================
+  TRAINING cnn_model
+============================================================
+C:\Users\Chetana\OneDrive\Desktop\DAV_LAB\venv\lib\site-packages\torch\utils\data\dataloader.py:666: UserWarning: 'pin_memory' argument is set as true but no accelerator is found, then device pinned memory won't be used.
+  warnings.warn(warn_msg)
+Epoch 01/10 | lr=0.00098 | train_loss=1.4729 train_acc=67.20% | val_loss=0.8248 val_acc=85.92%
+  [BEST] saved c:\Users\Chetana\OneDrive\Desktop\DAV_LAB\OCR_System\src\cnn_model.pth (val_acc=85.92%)
+Epoch 02/10 | lr=0.00090 | train_loss=0.9620 train_acc=81.69% | val_loss=0.7689 val_acc=87.65%
+  [BEST] saved c:\Users\Chetana\OneDrive\Desktop\DAV_LAB\OCR_System\src\cnn_model.pth (val_acc=87.65%)
+Epoch 03/10 | lr=0.00079 | train_loss=0.8922 train_acc=83.82% | val_loss=0.7489 val_acc=87.93%
+  [BEST] saved c:\Users\Chetana\OneDrive\Desktop\DAV_LAB\OCR_System\src\cnn_model.pth (val_acc=87.93%)
+Epoch 04/10 | lr=0.00065 | train_loss=0.8576 train_acc=84.87% | val_loss=0.7239 val_acc=88.64%
+  [BEST] saved c:\Users\Chetana\OneDrive\Desktop\DAV_LAB\OCR_System\src\cnn_model.pth (val_acc=88.64%)
+Epoch 05/10 | lr=0.00050 | train_loss=0.8311 train_acc=85.58% | val_loss=0.7084 val_acc=88.83%
+  [BEST] saved c:\Users\Chetana\OneDrive\Desktop\DAV_LAB\OCR_System\src\cnn_model.pth (val_acc=88.83%)
+Epoch 06/10 | lr=0.00035 | train_loss=0.8097 train_acc=86.29% | val_loss=0.6986 val_acc=89.25%
+  [BEST] saved c:\Users\Chetana\OneDrive\Desktop\DAV_LAB\OCR_System\src\cnn_model.pth (val_acc=89.25%)
+Epoch 07/10 | lr=0.00021 | train_loss=0.7915 train_acc=86.84% | val_loss=0.6873 val_acc=89.18%
+Epoch 08/10 | lr=0.00010 | train_loss=0.7766 train_acc=87.19% | val_loss=0.6772 val_acc=89.45%
+  [BEST] saved c:\Users\Chetana\OneDrive\Desktop\DAV_LAB\OCR_System\src\cnn_model.pth (val_acc=89.45%)
+Epoch 09/10 | lr=0.00002 | train_loss=0.7668 train_acc=87.50% | val_loss=0.6732 val_acc=89.43%
+Epoch 10/10 | lr=0.00000 | train_loss=0.7617 train_acc=87.73% | val_loss=0.6700 val_acc=89.80%
+  [BEST] saved c:\Users\Chetana\OneDrive\Desktop\DAV_LAB\OCR_System\src\cnn_model.pth (val_acc=89.80%)
+
+[OK] Best val acc: 89.80%
+[OK] History saved: c:\Users\Chetana\OneDrive\Desktop\DAV_LAB\OCR_System\src\cnn_model_training_history.csv
+
+
+------------------------------------------------------------
+  EVALUATING cnn_model
+------------------------------------------------------------
+
+[cnn_model] Test Accuracy:       89.65%
+[cnn_model] Top-3 Test Accuracy: 99.30%
+  saved: c:\Users\Chetana\OneDrive\Desktop\DAV_LAB\OCR_System\cnn_model_classification_report.csv
+  saved: c:\Users\Chetana\OneDrive\Desktop\DAV_LAB\OCR_System\cnn_model_confusion_matrix.csv

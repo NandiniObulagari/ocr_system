@@ -1,0 +1,41 @@
+# Models (too large for GitHub)
+*.pth
+*.safetensors
+*.bin
+
+# Downloaded HuggingFace TrOCR model weights
+models/trocr/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+
+# Virtual env
+venv/
+env/
+
+# Temp upload files
+src/_uploaded*.png
+src/_uploaded*.jpg
+
+# Notebooks checkpoints
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Data (large binary/processed files - not for version control)
+src/data/raw/
+src/data/processed/
+data/
+src/data_train/
+src/data_test/
+emnist_images/
+
+# Large binary data formats
+*.pt
+*.ubyte
+*ubyte

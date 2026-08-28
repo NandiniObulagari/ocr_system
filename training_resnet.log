@@ -1,0 +1,34 @@
+
+============================================================
+  TRAINING resnet_model
+============================================================
+C:\Users\Chetana\OneDrive\Desktop\DAV_LAB\venv\lib\site-packages\torch\utils\data\dataloader.py:666: UserWarning: 'pin_memory' argument is set as true but no accelerator is found, then device pinned memory won't be used.
+  warnings.warn(warn_msg)
+Epoch 01/8 | lr=0.00096 | train_loss=1.1405 train_acc=74.16% | val_loss=0.7977 val_acc=84.70%
+  [BEST] saved c:\Users\Chetana\OneDrive\Desktop\DAV_LAB\OCR_System\src\resnet_model.pth (val_acc=84.70%)
+Epoch 02/8 | lr=0.00085 | train_loss=0.8356 train_acc=83.20% | val_loss=0.7467 val_acc=85.80%
+  [BEST] saved c:\Users\Chetana\OneDrive\Desktop\DAV_LAB\OCR_System\src\resnet_model.pth (val_acc=85.80%)
+Epoch 03/8 | lr=0.00069 | train_loss=0.7836 train_acc=84.70% | val_loss=0.7030 val_acc=87.79%
+  [BEST] saved c:\Users\Chetana\OneDrive\Desktop\DAV_LAB\OCR_System\src\resnet_model.pth (val_acc=87.79%)
+Epoch 04/8 | lr=0.00050 | train_loss=0.7518 train_acc=85.86% | val_loss=0.6808 val_acc=88.22%
+  [BEST] saved c:\Users\Chetana\OneDrive\Desktop\DAV_LAB\OCR_System\src\resnet_model.pth (val_acc=88.22%)
+Epoch 05/8 | lr=0.00031 | train_loss=0.7198 train_acc=86.76% | val_loss=0.6605 val_acc=89.18%
+  [BEST] saved c:\Users\Chetana\OneDrive\Desktop\DAV_LAB\OCR_System\src\resnet_model.pth (val_acc=89.18%)
+Epoch 06/8 | lr=0.00015 | train_loss=0.6910 train_acc=87.67% | val_loss=0.6505 val_acc=88.91%
+Epoch 07/8 | lr=0.00004 | train_loss=0.6667 train_acc=88.52% | val_loss=0.6329 val_acc=89.85%
+  [BEST] saved c:\Users\Chetana\OneDrive\Desktop\DAV_LAB\OCR_System\src\resnet_model.pth (val_acc=89.85%)
+Epoch 08/8 | lr=0.00000 | train_loss=0.6505 train_acc=88.99% | val_loss=0.6207 val_acc=90.37%
+  [BEST] saved c:\Users\Chetana\OneDrive\Desktop\DAV_LAB\OCR_System\src\resnet_model.pth (val_acc=90.37%)
+
+[OK] Best val acc: 90.37%
+[OK] History saved: c:\Users\Chetana\OneDrive\Desktop\DAV_LAB\OCR_System\src\resnet_model_training_history.csv
+
+
+------------------------------------------------------------
+  EVALUATING resnet_model
+------------------------------------------------------------
+
+[resnet_model] Test Accuracy:       90.06%
+[resnet_model] Top-3 Test Accuracy: 99.41%
+  saved: c:\Users\Chetana\OneDrive\Desktop\DAV_LAB\OCR_System\resnet_model_classification_report.csv
+  saved: c:\Users\Chetana\OneDrive\Desktop\DAV_LAB\OCR_System\resnet_model_confusion_matrix.csv
